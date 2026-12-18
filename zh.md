@@ -54,6 +54,7 @@ permalink: /zh.html
   <strong>ICLR</strong>
   <strong>TIFS*2</strong>
   <strong>中国科学-信息科学*2</strong>
+  <strong>TCSVT*2</strong>
 </div>
 
 <div class="news-timeline">
