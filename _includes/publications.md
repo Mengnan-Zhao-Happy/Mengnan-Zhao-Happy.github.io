@@ -15,6 +15,34 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+    <div class="title"><a href="https://arxiv.org/pdf/2402.18211.pdf">COMPASS: Dual Recalibration for Long-Tailed Adversarial Training</a></div>
+    <div class="author"><strong>Mengnan Zhao</strong>, Chao Xu, Bo Wang, Tianhang Zheng, Jie Cui, Geyong Min</div>
+    <div class="pub-meta">
+    <div class="periodical"><em>International Conference on Learning Representations, 2027.</em></div>
+    <div class="pub-rank-badges"><span>Conference</span><span>CCF A</span></div>
+    </div>
+    <div class="links">
+    <a href="https://mengnan-zhao-happy.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a>
+      <a href="https://mengnan-zhao-happy.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
+      <a href="https://mengnan-zhao-happy.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">GitHub</a>
+      <a href="https://mengnan-zhao-happy.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Package</a>
+      <a href="https://mengnan-zhao-happy.github.io/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">BibTeX</a>
+      <strong><i style="color:#7b5aa6">arXiv.org</i></strong>
+    </div>
+  </div>
+</div>
+</li>
+
+
+
+<li>
+<div class="pub-row">
+
+  <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+    <abbr class="badge">CVPR</abbr>
+  </div>
+
+  <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://arxiv.org/pdf/2402.18211.pdf">Mitigating Error Amplification in Fast Adversarial Training</a></div>
     <div class="author"><strong>Mengnan Zhao</strong>, Lihe Zhang, BoWang, Tianhang Zheng, Hong Zhong, Geyong Min</div>
     <div class="pub-meta">
