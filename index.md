@@ -46,6 +46,7 @@ He is also a visiting Ph.D. of Learning and Vision (LV) Lab at the National Univ
 
 <div class="venue-strip">
   <span>TOP C/J</span>
+  <strong>ICLR</strong>
   <strong>CVPR</strong>
   <strong>ICCV</strong>
   <strong>ECCV</strong>
